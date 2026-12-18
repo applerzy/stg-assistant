@@ -1,0 +1,7 @@
+{
+  "display_name": "samuraia Auto_Bomb",
+  "rom_file": "samuraiab.zip",
+  "rom_sha256": "8a1bd43a9acbf5c759f024c31b10e0977be9fb3752dca506ea948abb3162638d",
+  "game_driver": "samuraia",
+  "launcher_version": "1.3"
+}

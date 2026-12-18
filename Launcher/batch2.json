@@ -1,0 +1,381 @@
+{
+  "blswhstl": {
+    "kind": "twinbee",
+    "players": [
+      {
+        "base": 3146368
+      },
+      {
+        "base": 3147392
+      }
+    ]
+  },
+  "thndrx2": {
+    "kind": "thndrx2",
+    "players": [
+      {
+        "base": 1056832
+      },
+      {
+        "base": 1056864
+      }
+    ]
+  },
+  "salamand": {
+    "kind": "salamand",
+    "players": [
+      {
+        "base": 525568
+      },
+      {
+        "base": 525616
+      }
+    ],
+    "body": {
+      "first": 22,
+      "last": 23,
+      "bytes": true,
+      "pcs": [
+        28386,
+        28392,
+        28454,
+        28482,
+        28742,
+        28748,
+        28818,
+        28846,
+        29010,
+        29016,
+        29078,
+        29106
+      ]
+    }
+  },
+  "gradius3": {
+    "kind": "gradius3",
+    "players": [
+      {
+        "base": 1052672
+      }
+    ],
+    "body": {
+      "first": 20,
+      "last": 23,
+      "pcs": [
+        139676,
+        139682,
+        139762,
+        139778,
+        139878,
+        139906
+      ]
+    }
+  },
+  "vulcan": {
+    "kind": "vulcan",
+    "players": [
+      {
+        "base": 1310800
+      }
+    ],
+    "body": {
+      "first": 20,
+      "last": 23,
+      "pcs": [
+        28146,
+        28152,
+        28170,
+        28176
+      ]
+    }
+  },
+  "gametngk": {
+    "kind": "gametngk",
+    "players": [
+      {
+        "base": 4276093482
+      },
+      {
+        "base": 4276093738
+      }
+    ],
+    "body": {
+      "first": 68,
+      "last": 75,
+      "little": true,
+      "pcs": [
+        4292895847,
+        4292895865,
+        4292895883,
+        4292895901,
+        4292898510,
+        4292898528,
+        4292898546,
+        4292898564
+      ]
+    },
+    "auto_defence": true
+  },
+  "p47aces": {
+    "kind": "p47aces",
+    "players": [
+      {
+        "base": 4276156416
+      },
+      {
+        "base": 4276156544
+      }
+    ],
+    "body": {
+      "first": 88,
+      "last": 91,
+      "little": true,
+      "pcs": [
+        4292937760,
+        4292937764
+      ]
+    },
+    "auto_defence": true
+  },
+  "thunderx": {
+    "kind": "thunderx",
+    "players": [
+      {
+        "base": 18816
+      },
+      {
+        "base": 18944
+      }
+    ],
+    "body": {
+      "first": 12,
+      "last": 13,
+      "bytes": true,
+      "pcs": [
+        56432
+      ]
+    }
+  },
+  "parodius": {
+    "kind": "parodius",
+    "players": [
+      {
+        "base": 432
+      }
+    ],
+    "body": {
+      "first": 26,
+      "last": 27,
+      "bytes": true,
+      "pcs": [
+        30102,
+        30124
+      ]
+    },
+    "auto_defence": true
+  },
+  "xexex": {
+    "kind": "xexex",
+    "players": [
+      {
+        "base": 599808
+      },
+      {
+        "base": 600064
+      }
+    ],
+    "body": {
+      "first": 30,
+      "last": 33,
+      "pcs": [
+        35954,
+        35960,
+        35980,
+        35986
+      ]
+    }
+  },
+  "fantjour": {
+    "kind": "gxclassic",
+    "players": [
+      {
+        "base": 12583936
+      },
+      {
+        "base": 12595712
+      }
+    ],
+    "body": {
+      "first": 56,
+      "last": 59,
+      "big32": true,
+      "pcs": [
+        3018468,
+        3018492,
+        3018536,
+        3018560,
+        3018590,
+        3018594,
+        3018618,
+        3018622,
+        3018726,
+        3018730,
+        3018762,
+        3018766,
+        3018842,
+        3018846,
+        3018876,
+        3018880
+      ]
+    },
+    "auto_defence": true
+  },
+  "nemesis": {
+    "kind": "nemesis",
+    "players": [
+      {
+        "base": 395264
+      }
+    ],
+    "patches": [
+      {
+        "address": 63776,
+        "before": 2048,
+        "after": 768
+      },
+      {
+        "address": 63780,
+        "before": 4096,
+        "after": 1536
+      },
+      {
+        "address": 63856,
+        "before": 3072,
+        "after": 1792
+      },
+      {
+        "address": 63862,
+        "before": 6144,
+        "after": 3584
+      },
+      {
+        "address": 63990,
+        "before": 2048,
+        "after": 768
+      },
+      {
+        "address": 63994,
+        "before": 4096,
+        "after": 1536
+      },
+      {
+        "address": 63754,
+        "before": 2560,
+        "after": 4608
+      }
+    ]
+  },
+  "p47": {
+    "kind": "p47",
+    "players": [
+      {
+        "base": 1016080
+      },
+      {
+        "base": 1016096
+      }
+    ],
+    "patches": [
+      {
+        "address": 41750,
+        "before": 28,
+        "after": 22
+      },
+      {
+        "address": 41752,
+        "before": 10,
+        "after": 16
+      },
+      {
+        "address": 41754,
+        "before": 13,
+        "after": 10
+      },
+      {
+        "address": 41756,
+        "before": 5,
+        "after": 8
+      }
+    ]
+  },
+  "sexyparo": {
+    "kind": "gxclassic",
+    "players": [
+      {
+        "base": 12586500
+      },
+      {
+        "base": 12598020
+      }
+    ],
+    "body": {
+      "first": 56,
+      "last": 59,
+      "big32": true,
+      "pcs": [
+        2794916,
+        2794932,
+        2794946,
+        2794970
+      ]
+    },
+    "auto_defence": true
+  },
+  "salmndr2": {
+    "kind": "salmndr2",
+    "players": [
+      {
+        "base": 12584032
+      },
+      {
+        "base": 12584974
+      }
+    ],
+    "body": {
+      "first": 10,
+      "last": 13,
+      "big32": true,
+      "pcs": [
+        2144838,
+        2144842,
+        2145520,
+        2145524,
+        2145978,
+        2145982
+      ]
+    }
+  },
+  "edf": {
+    "kind": "edf",
+    "players": [
+      {
+        "base": 426096
+      },
+      {
+        "base": 426240
+      }
+    ]
+  },
+  "airbustr": {
+    "kind": "airbustr",
+    "cpu": ":master",
+    "players": [
+      {
+        "base": 51264
+      },
+      {
+        "base": 51272
+      }
+    ]
+  }
+}

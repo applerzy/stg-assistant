@@ -1,0 +1,7 @@
+{
+  "display_name": "Salamander 2 (ver JAA)",
+  "game_driver": "salmndr2",
+  "rom_file": "salmndr2.zip",
+  "rom_sha256": "44f1bfa871ee5ef0edb2d4eb5c36a6c7855ce0622d3574a7e2597b04e2fc8ba2",
+  "bios_file": "konamigx.zip"
+}

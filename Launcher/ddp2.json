@@ -1,0 +1,7 @@
+{
+  "display_name": "DoDonPachi II - Bee Storm (World, ver. 102)",
+  "game_driver": "ddp2",
+  "rom_file": "ddp2.zip",
+  "rom_sha256": "41f47ecb1d125e8fee9c1de993990d9df7e62d3f34f7d9dc68374197b0c891d7",
+  "bios_file": "pgm.zip"
+}

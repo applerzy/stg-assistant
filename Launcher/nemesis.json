@@ -1,0 +1,6 @@
+{
+  "display_name": "Nemesis (ROM version)",
+  "game_driver": "nemesis",
+  "rom_file": "nemesis.zip",
+  "rom_sha256": "637f3d1a784819f365f77db995e52ec7625fba658bbfb43d6b0c344014ce81b2"
+}

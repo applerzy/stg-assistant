@@ -1,0 +1,10 @@
+{
+  "display_name": "棉花小魔女 2 / Cotton 2",
+  "game_driver": "cotton2",
+  "rom_file": "cotton2.zip",
+  "rom_sha256": "445dc909a80e2f91029c35c20b7c73df0de530e05532694aae32953c247ee9d2",
+  "bios_file": [
+    "stvbios.zip",
+    "segabill.zip"
+  ]
+}

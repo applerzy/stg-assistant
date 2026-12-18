@@ -1,0 +1,9 @@
+{
+  "display_name": "四国战机 2 / Aero Fighters 2",
+  "game_driver": "sonicwi2",
+  "rom_file": "sonicwi2.zip",
+  "rom_sha256": "adc06a0ae3b3465508acb7e5cccdaeab2b785aeba1aaa545e4b65918383df97c",
+  "bios_file": [
+    "neogeo.zip"
+  ]
+}

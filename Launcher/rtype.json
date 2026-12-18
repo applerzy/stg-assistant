@@ -1,0 +1,6 @@
+{
+  "display_name": "R-Type (World)",
+  "game_driver": "rtype",
+  "rom_file": "rtype.zip",
+  "rom_sha256": "ff1bcbd022d3b7157bf613ab4a171c7e96952f364638a90903d36d009cf56030"
+}

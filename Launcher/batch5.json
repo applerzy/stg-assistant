@@ -1,0 +1,273 @@
+{
+  "rdft": {
+    "kind": "spi",
+    "players": [
+      5440,
+      5776
+    ],
+    "stock": [
+      170628,
+      170704
+    ],
+    "lives": [
+      170625,
+      170701
+    ],
+    "received_pcs": [
+      2148753,
+      2148763,
+      2148773,
+      2148783,
+      2149121,
+      2149131,
+      2149141,
+      2149151
+    ],
+    "collision_first": 2148748,
+    "collision_last": 2149359,
+    "scroll": 170096,
+    "ports": [
+      ":INPUTS",
+      ":INPUTS"
+    ],
+    "buttons": [
+      32,
+      8192
+    ],
+    "bomb_busy": 170120,
+    "bomb_lock": 170092
+  },
+  "rdft2": {
+    "kind": "spi",
+    "players": [
+      5440,
+      5776
+    ],
+    "stock": [
+      165114,
+      165200
+    ],
+    "lives": [
+      165113,
+      165199
+    ],
+    "received_pcs": [
+      2166733,
+      2166743,
+      2166753,
+      2166763,
+      2167109,
+      2167119,
+      2167129,
+      2167139
+    ],
+    "collision_first": 2166728,
+    "collision_last": 2167347,
+    "scroll": 164400,
+    "ports": [
+      ":INPUTS",
+      ":INPUTS"
+    ],
+    "buttons": [
+      32,
+      8192
+    ]
+  },
+  "rfjet": {
+    "kind": "spi",
+    "players": [
+      5440,
+      5776
+    ],
+    "stock": [
+      166794,
+      166914
+    ],
+    "lives": [
+      166793,
+      166913
+    ],
+    "received_pcs": [
+      2189345,
+      2189355,
+      2189365,
+      2189375,
+      2189721,
+      2189731,
+      2189741,
+      2189751
+    ],
+    "collision_first": 2189340,
+    "collision_last": 2189959,
+    "scroll": 166096,
+    "ports": [
+      ":INPUTS",
+      ":INPUTS"
+    ],
+    "buttons": [
+      32,
+      8192
+    ]
+  },
+  "raiden2": {
+    "kind": "cop",
+    "bomb_protection_frames": 30,
+    "players": [
+      3440,
+      3664
+    ],
+    "stock": [
+      40678,
+      40740
+    ],
+    "lives": [
+      40686,
+      40748
+    ],
+    "received_pcs": [
+      647085,
+      647337
+    ],
+    "ports": [
+      ":P1_P2",
+      ":P1_P2"
+    ],
+    "buttons": [
+      32,
+      8192
+    ]
+  },
+  "raiden2dx": {
+    "kind": "cop",
+    "bomb_protection_frames": 30,
+    "players": [
+      3440,
+      3664
+    ],
+    "stock": [
+      40678,
+      40740
+    ],
+    "lives": [
+      40686,
+      40748
+    ],
+    "received_pcs": [
+      606699,
+      606951
+    ],
+    "ports": [
+      ":P1_P2",
+      ":P1_P2"
+    ],
+    "buttons": [
+      32,
+      8192
+    ]
+  },
+  "raiden": {
+    "kind": "dualv30",
+    "bomb_protection_frames": 30,
+    "players": [
+      4538,
+      4650
+    ],
+    "stock": [
+      2963,
+      3001
+    ],
+    "lives": [
+      2949,
+      2987
+    ],
+    "ports": [
+      ":P1_P2",
+      ":P1_P2"
+    ],
+    "buttons": [
+      32,
+      8192
+    ]
+  },
+  "viprp1": {
+    "kind": "spi",
+    "players": [
+      5092,
+      5424
+    ],
+    "stock": [
+      124123,
+      124187
+    ],
+    "lives": [
+      124122,
+      124186
+    ],
+    "received_pcs": [
+      2147929,
+      2147939,
+      2147949,
+      2147959,
+      2148293,
+      2148303,
+      2148313,
+      2148323,
+      2148661,
+      2148671,
+      2148681,
+      2148691,
+      2148873,
+      2148883,
+      2148893,
+      2148903
+    ],
+    "collision_first": 2147924,
+    "collision_last": 2149139,
+    "scroll": 123524,
+    "hit": 58,
+    "actor": 70,
+    "category": 71,
+    "ports": [
+      ":INPUTS",
+      ":INPUTS"
+    ],
+    "buttons": [
+      32,
+      8192
+    ],
+    "hit_mask": 48
+  },
+  "raidendxj": {
+    "kind": "cop",
+    "bomb_protection_frames": 30,
+    "players": [
+      3424,
+      3648
+    ],
+    "stock": [
+      42316,
+      42412
+    ],
+    "lives": [
+      42324,
+      42420
+    ],
+    "received_pcs": [
+      550653,
+      550907
+    ],
+    "ports": [
+      ":P1_P2",
+      ":P1_P2"
+    ],
+    "buttons": [
+      32,
+      8192
+    ],
+    "cop_bomb_busy": 42523,
+    "cop_bomb_lock": 42866,
+    "cop_action": 136,
+    "crop_x": 32,
+    "core_radius": 1.5
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "display_name": "太空战斗机 G Ver.2 / G Darius Ver.2",
+  "game_driver": "gdarius2",
+  "rom_file": "gdarius2.zip",
+  "rom_sha256": "5a9e28ab58ffb1f4daa7f012d445deab789477bba47fbb141bd6b0633ec5dfec",
+  "bios_file": [
+    "coh1000t.zip"
+  ]
+}

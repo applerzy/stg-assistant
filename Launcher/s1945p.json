@@ -1,0 +1,7 @@
+{
+  "display_name": "s1945p Auto Bomb",
+  "rom_file": "s1945pab.zip",
+  "rom_sha256": "3525258fe80aee06ae19a0ca749c7f938cee891f63946887ce0a35e524eb2f6c",
+  "game_driver": "s1945p",
+  "bios_file": "neogeo.zip"
+}

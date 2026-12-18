@@ -1,0 +1,10 @@
+{
+  "display_name": "闪亮银枪 / Radiant Silvergun",
+  "game_driver": "rsgun",
+  "rom_file": "rsgun.zip",
+  "rom_sha256": "15dacafa66d3018840326e89de1685b9c0ab5c94217b9d659f0043fa3f86a2a5",
+  "bios_file": [
+    "stvbios.zip",
+    "segabill.zip"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "display_name": "夜袭战机 / Night Raid",
+  "game_driver": "nightrai",
+  "rom_file": "nightrai.zip",
+  "rom_sha256": "fa789b062b2bf065c2fa981f66820aef147bbf66702604e0c151597d4c551ebe",
+  "bios_file": [
+    "coh3002t.zip"
+  ],
+  "disk_file": "nightrai/nightrai.chd",
+  "disk_sha256": "85a29ab6bef3cd8c21d44cd0fa14fecaa32d187d565f02c916ed7bc09063967b"
+}

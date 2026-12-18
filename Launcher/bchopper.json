@@ -1,0 +1,6 @@
+{
+  "display_name": "Battle Chopper (World)",
+  "game_driver": "bchopper",
+  "rom_file": "bchopper.zip",
+  "rom_sha256": "4db2326bd4c09245a0ab16de15805379229eebbd061b03f81925ed7ca1547bba"
+}

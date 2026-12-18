@@ -1,0 +1,6 @@
+{
+  "display_name": "R-Type Leo (World)",
+  "game_driver": "rtypeleo",
+  "rom_file": "rtypeleo.zip",
+  "rom_sha256": "22df44cf35d26475b20bbc6efe907a2fb81feec93b06860a52ee0c66f302ba47"
+}

@@ -1,0 +1,167 @@
+{
+  "sstriker": {
+    "kind": "old",
+    "players": [
+      1054480,
+      1054672
+    ],
+    "body_table": 211016,
+    "table_first": 211016,
+    "table_last": 262143,
+    "body_pcs": [
+      65142,
+      65152,
+      65168,
+      65178
+    ],
+    "ports": [
+      ":IN1",
+      ":IN2"
+    ],
+    "buttons": [
+      32,
+      32
+    ]
+  },
+  "kingdmgp": {
+    "kind": "old",
+    "players": [
+      1053354,
+      1053610
+    ],
+    "roster_slots": {
+      "first": 1053354,
+      "count": 8,
+      "stride": 256
+    },
+    "body_table": 342394,
+    "table_first": 342394,
+    "table_last": 393215,
+    "body_pcs": [
+      79386,
+      79396,
+      79412,
+      79422
+    ],
+    "ports": [
+      ":IN1",
+      ":IN2"
+    ],
+    "buttons": [
+      32,
+      32
+    ]
+  },
+  "batrider": {
+    "kind": "batrider",
+    "players": [
+      2113634,
+      2114004
+    ],
+    "table_first": 655360,
+    "table_last": 2097151,
+    "body_pcs": [
+      39102,
+      39382,
+      39404
+    ],
+    "graphics_first": 655360,
+    "graphics_last": 2097151,
+    "render_pc": 17714,
+    "auto_patches": [
+      {
+        "address": 195588,
+        "before": "6600000a",
+        "after": "4e714e71"
+      },
+      {
+        "address": 39508,
+        "before": "66000014",
+        "after": "4e714e71"
+      },
+      {
+        "address": 39512,
+        "before": "4a2d",
+        "after": "4a6d"
+      },
+      {
+        "address": 195592,
+        "before": "4a2d",
+        "after": "4a6d"
+      },
+      {
+        "address": 198100,
+        "before": "4a2e",
+        "after": "4a6e"
+      }
+    ]
+  },
+  "bgaregga": {
+    "kind": "garegga",
+    "players": [
+      1054104,
+      1054352
+    ],
+    "table_first": 720896,
+    "table_last": 1048575,
+    "body_pcs": [
+      47000,
+      47008,
+      47230,
+      47238,
+      47422,
+      47430
+    ],
+    "graphics_first": 720896,
+    "graphics_last": 1048575,
+    "render_pc": 17096,
+    "ports": [
+      ":IN1",
+      ":IN2"
+    ],
+    "buttons": [
+      32,
+      32
+    ]
+  },
+  "cairblad": {
+    "kind": "v60",
+    "players": [
+      6004,
+      6436
+    ],
+    "ports": [
+      ":P1",
+      ":P2"
+    ],
+    "buttons": [
+      4,
+      4
+    ]
+  },
+  "sokyugrt": {
+    "kind": "stv",
+    "players": [
+      101172288,
+      101172480
+    ],
+    "ports": [
+      ":PORTA",
+      ":PORTB"
+    ],
+    "buttons": [
+      2,
+      2
+    ],
+    "nodes_first": 101491272,
+    "nodes_last": 101499463,
+    "body_pcs": [
+      100820462,
+      100820470,
+      100820478,
+      100820486,
+      100820494,
+      100820502
+    ]
+  }
+}

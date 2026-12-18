@@ -1,0 +1,7 @@
+{
+  "display_name": "末日之刃 / Zed Blade / Operation Ragnarok",
+  "game_driver": "zedblade",
+  "rom_file": "zedblade.zip",
+  "rom_sha256": "d47c51b2398df3aef509251cfbe7d2d8b11ca18a7c52e1a53f9b0edee8fd2b98",
+  "bios_file": "neogeo.zip"
+}

@@ -1,0 +1,7 @@
+{
+  "display_name": "DoDonPachi Dai-Ou-Jou Black Label (Japan, 2002.10.07 Black Ver)",
+  "game_driver": "ddpdojblkb",
+  "rom_file": "ddpdojblkb.zip",
+  "rom_sha256": "28b95bb7dc733dd09665f053a12f6c9ca703801066d2a329b664efd3a0b1fab0",
+  "bios_file": "ddp3.zip"
+}

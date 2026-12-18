@@ -1,0 +1,9 @@
+{
+  "display_name": "电子作战 / Alcon",
+  "game_driver": "alcon",
+  "rom_file": "alcon.zip",
+  "rom_sha256": "03771ff9ceefaa5e6296a9aea743b101da7bb2d102429b14959f99252200b4f5",
+  "bios_file": [
+    "m68705p5.zip"
+  ]
+}

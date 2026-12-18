@@ -1,0 +1,9 @@
+{
+  "display_name": "虎式直升机 / Tiger-Heli",
+  "game_driver": "tigerh",
+  "rom_file": "tigerh.zip",
+  "rom_sha256": "bae146d1173bd67471dacd8391cbb5106ba61f290aa9acd7d36193afb784f92f",
+  "bios_file": [
+    "m68705p5.zip"
+  ]
+}

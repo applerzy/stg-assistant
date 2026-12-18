@@ -1,0 +1,7 @@
+{
+  "display_name": "风云战机 / Acrobat Mission",
+  "game_driver": "acrobatm",
+  "rom_file": "acrobatm.zip",
+  "rom_sha256": "f3f73d71cc4d3276b933a6bcf0a139cd5b5dee5134beb5e385011978e152dbaa",
+  "bios_file": "nmk004.zip"
+}

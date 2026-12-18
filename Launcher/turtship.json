@@ -1,0 +1,6 @@
+{
+  "display_name": "Turtle Ship (North America)",
+  "game_driver": "turtship",
+  "rom_file": "turtship.zip",
+  "rom_sha256": "9d2ea83883cf93fb3518faed2fc928301ea490440c66116cd46831e33a3ad7e1"
+}

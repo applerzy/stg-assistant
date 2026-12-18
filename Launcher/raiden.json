@@ -1,0 +1,6 @@
+{
+  "display_name": "雷电 / Raiden",
+  "game_driver": "raiden",
+  "rom_file": "raiden.zip",
+  "rom_sha256": "7c43972f32d0a952320740fc834a3f782f71c621e575497929e2ce3c6cf83f64"
+}

@@ -1,0 +1,26 @@
+# Compiled binaries & archives
+*.exe
+*.dll
+*.zip
+*.7z
+*.chd
+*.bak
+*.update
+
+# Runtime, ROMs, saves & local logs
+Data/
+roms/
+work/
+Validation/
+output/
+*.log
+*.variant
+manager.lock
+
+# Editor / OS
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db

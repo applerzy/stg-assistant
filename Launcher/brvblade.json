@@ -1,0 +1,7 @@
+{
+  "display_name": "Brave Blade (World)",
+  "game_driver": "brvblade",
+  "rom_file": "brvblade.zip",
+  "rom_sha256": "ece937abe3bfff431c7412d1894aef2db84ec4493c9d66ab36da8789c90cf82b",
+  "bios_file": "coh1002m.zip"
+}

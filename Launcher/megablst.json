@@ -1,0 +1,7 @@
+{
+  "display_name": "空间战机 / Mega Blast",
+  "game_driver": "megablst",
+  "rom_file": "megablst.zip",
+  "rom_sha256": "d138fd35018522ecb8838acfad33ad62bbec2934a7b16a563df8d2886bbfce97",
+  "bios_file": "cchip.zip"
+}

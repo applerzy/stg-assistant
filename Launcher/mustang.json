@@ -1,0 +1,7 @@
+{
+  "display_name": "野马战机 / US AAF Mustang",
+  "game_driver": "mustang",
+  "rom_file": "mustang.zip",
+  "rom_sha256": "8d467c3f6fd8e65c734cb27d27a770317b92ce55413637a77cde903c1deb3705",
+  "bios_file": "nmk004.zip"
+}

@@ -1,0 +1,10 @@
+{
+  "display_name": "紫炎龙 / Shienryu",
+  "game_driver": "shienryu",
+  "rom_file": "shienryu.zip",
+  "rom_sha256": "b2952de90d28dedfffe41776d2fde56344fe008ae7334ebfe4ef5f15d7cabd0c",
+  "bios_file": [
+    "stvbios.zip",
+    "segabill.zip"
+  ]
+}

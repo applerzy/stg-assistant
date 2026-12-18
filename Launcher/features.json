@@ -1,0 +1,3355 @@
+{
+  "games": {
+    "aerofgtab": {
+      "verified_small": true,
+      "runtime_small": false,
+      "restore": [
+        {
+          "name": "1.u4",
+          "patches": [
+            {
+              "offset": 101624,
+              "data": "694a1e"
+            },
+            {
+              "offset": 101628,
+              "data": "00672602"
+            },
+            {
+              "offset": 102262,
+              "data": "100804"
+            },
+            {
+              "offset": 102266,
+              "data": "00662600"
+            },
+            {
+              "offset": 102290,
+              "data": "100020"
+            },
+            {
+              "offset": 102294,
+              "data": "754e"
+            },
+            {
+              "offset": 520192,
+              "data": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+            },
+            {
+              "offset": 520229,
+              "data": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+            }
+          ]
+        }
+      ],
+      "small": [
+        {
+          "name": "1.u4",
+          "patches": [
+            {
+              "offset": 171964,
+              "data": "f94e07"
+            },
+            {
+              "offset": 171968,
+              "data": "00f2"
+            },
+            {
+              "offset": 520704,
+              "data": "7c24"
+            },
+            {
+              "offset": 520707,
+              "data": "00c006121000080600006714004002300000660c00b94e070056f200652a007c24"
+            },
+            {
+              "offset": 520741,
+              "data": "002007121000080600006714004002300000660c00b94e070056f2006508003c02fe00754eea08060001003c000100754e80422a3054006a9050003b1054002a32500040d268b25400006240002a325400409268b250000065320080422a3056006a9052003b102a002a32520040d268b25600006216002a325600409268b25200006508003c000100754e3c02fe00754e000001010201020203030403040405050005"
+            }
+          ]
+        }
+      ]
+    },
+    "samuraiab": {
+      "verified_small": true,
+      "runtime_small": false,
+      "restore": [
+        {
+          "name": "4-u127.bin",
+          "patches": [
+            {
+              "offset": 222980,
+              "data": "6a426a006200"
+            },
+            {
+              "offset": 262016,
+              "data": "0000"
+            },
+            {
+              "offset": 262019,
+              "data": "0000000000"
+            },
+            {
+              "offset": 262025,
+              "data": "000000000000"
+            },
+            {
+              "offset": 262032,
+              "data": "000000"
+            },
+            {
+              "offset": 262036,
+              "data": "00000000000000"
+            },
+            {
+              "offset": 262044,
+              "data": "00"
+            },
+            {
+              "offset": 262046,
+              "data": "00000000"
+            }
+          ]
+        },
+        {
+          "name": "5-u126.bin",
+          "patches": [
+            {
+              "offset": 222980,
+              "data": "60"
+            },
+            {
+              "offset": 222982,
+              "data": "0800"
+            },
+            {
+              "offset": 262016,
+              "data": "00"
+            },
+            {
+              "offset": 262018,
+              "data": "00"
+            },
+            {
+              "offset": 262020,
+              "data": "00"
+            },
+            {
+              "offset": 262022,
+              "data": "00"
+            },
+            {
+              "offset": 262024,
+              "data": "00"
+            },
+            {
+              "offset": 262026,
+              "data": "00"
+            },
+            {
+              "offset": 262028,
+              "data": "0000000000"
+            },
+            {
+              "offset": 262034,
+              "data": "00"
+            },
+            {
+              "offset": 262036,
+              "data": "00"
+            },
+            {
+              "offset": 262038,
+              "data": "00"
+            },
+            {
+              "offset": 262040,
+              "data": "000000"
+            },
+            {
+              "offset": 262044,
+              "data": "00"
+            },
+            {
+              "offset": 262046,
+              "data": "00"
+            }
+          ]
+        }
+      ],
+      "rectangles": [
+        {
+          "address": 6642,
+          "before": [
+            [
+              -6,
+              0,
+              6,
+              6
+            ]
+          ],
+          "after": [
+            [
+              -2,
+              2,
+              2,
+              4
+            ]
+          ]
+        },
+        {
+          "address": 6702,
+          "before": [
+            [
+              -3,
+              0,
+              3,
+              6
+            ]
+          ],
+          "after": [
+            [
+              -1,
+              2,
+              1,
+              4
+            ]
+          ]
+        },
+        {
+          "address": 6762,
+          "before": [
+            [
+              -3,
+              -12,
+              3,
+              2
+            ]
+          ],
+          "after": [
+            [
+              -1,
+              -7,
+              1,
+              -3
+            ]
+          ]
+        },
+        {
+          "address": 6822,
+          "before": [
+            [
+              -5,
+              -3,
+              5,
+              6
+            ]
+          ],
+          "after": [
+            [
+              -2,
+              0,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "address": 6882,
+          "before": [
+            [
+              -3,
+              -10,
+              3,
+              1
+            ]
+          ],
+          "after": [
+            [
+              -1,
+              -6,
+              1,
+              -3
+            ]
+          ]
+        },
+        {
+          "address": 6942,
+          "before": [
+            [
+              -6,
+              -7,
+              6,
+              1
+            ]
+          ],
+          "after": [
+            [
+              -2,
+              -4,
+              2,
+              -2
+            ]
+          ]
+        }
+      ],
+      "small": [
+        {
+          "name": "4-u127.bin",
+          "patches": [
+            {
+              "offset": 3322,
+              "data": "02"
+            },
+            {
+              "offset": 3324,
+              "data": "04"
+            },
+            {
+              "offset": 3352,
+              "data": "02"
+            },
+            {
+              "offset": 3354,
+              "data": "04"
+            },
+            {
+              "offset": 3382,
+              "data": "f9"
+            },
+            {
+              "offset": 3384,
+              "data": "fdff"
+            },
+            {
+              "offset": 3412,
+              "data": "000003"
+            },
+            {
+              "offset": 3442,
+              "data": "fa"
+            },
+            {
+              "offset": 3444,
+              "data": "fdff"
+            },
+            {
+              "offset": 3472,
+              "data": "fc"
+            },
+            {
+              "offset": 3474,
+              "data": "feff"
+            }
+          ]
+        },
+        {
+          "name": "5-u126.bin",
+          "patches": [
+            {
+              "offset": 3320,
+              "data": "fe"
+            },
+            {
+              "offset": 3322,
+              "data": "02"
+            },
+            {
+              "offset": 3350,
+              "data": "ff"
+            },
+            {
+              "offset": 3352,
+              "data": "01"
+            },
+            {
+              "offset": 3380,
+              "data": "ff"
+            },
+            {
+              "offset": 3382,
+              "data": "01"
+            },
+            {
+              "offset": 3410,
+              "data": "fe"
+            },
+            {
+              "offset": 3412,
+              "data": "02"
+            },
+            {
+              "offset": 3440,
+              "data": "ff"
+            },
+            {
+              "offset": 3442,
+              "data": "01"
+            },
+            {
+              "offset": 3470,
+              "data": "fe"
+            },
+            {
+              "offset": 3472,
+              "data": "02"
+            }
+          ]
+        }
+      ]
+    },
+    "gunbirdab": {
+      "verified_small": true,
+      "runtime_small": false,
+      "restore": [
+        {
+          "name": "4.u46",
+          "patches": [
+            {
+              "offset": 384,
+              "data": "00000000000000000000"
+            },
+            {
+              "offset": 395,
+              "data": "000000"
+            },
+            {
+              "offset": 399,
+              "data": "0000000000"
+            },
+            {
+              "offset": 405,
+              "data": "00000000000000000000"
+            },
+            {
+              "offset": 417,
+              "data": "000000"
+            },
+            {
+              "offset": 421,
+              "data": "00000000"
+            },
+            {
+              "offset": 426,
+              "data": "00"
+            },
+            {
+              "offset": 428,
+              "data": "00"
+            },
+            {
+              "offset": 430,
+              "data": "0000000000"
+            },
+            {
+              "offset": 436,
+              "data": "0000"
+            },
+            {
+              "offset": 465,
+              "data": "0000"
+            },
+            {
+              "offset": 469,
+              "data": "00000000"
+            },
+            {
+              "offset": 474,
+              "data": "00000000"
+            },
+            {
+              "offset": 480,
+              "data": "00000000"
+            },
+            {
+              "offset": 8860,
+              "data": "6a4a066f"
+            },
+            {
+              "offset": 9732,
+              "data": "fc33feff"
+            }
+          ]
+        },
+        {
+          "name": "5.u39",
+          "patches": [
+            {
+              "offset": 384,
+              "data": "a005a005a005a005a005a005a005a005a005a005a005a005a005a005a005a005a005a005a005a005a005a005a005a005a005a005a005a005"
+            },
+            {
+              "offset": 464,
+              "data": "a005a005a005a005a005a005a005a005a005"
+            },
+            {
+              "offset": 8860,
+              "data": "6e"
+            },
+            {
+              "offset": 9732,
+              "data": "01"
+            },
+            {
+              "offset": 9734,
+              "data": "8602"
+            }
+          ]
+        }
+      ],
+      "rectangles": [
+        {
+          "address": 198444,
+          "before": [
+            [
+              -2,
+              -5,
+              3,
+              4
+            ]
+          ],
+          "after": [
+            [
+              0,
+              -2,
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "address": 199572,
+          "before": [
+            [
+              -4,
+              -7,
+              4,
+              6
+            ]
+          ],
+          "after": [
+            [
+              -1,
+              -3,
+              1,
+              2
+            ]
+          ]
+        },
+        {
+          "address": 200250,
+          "before": [
+            [
+              -6,
+              -6,
+              6,
+              5
+            ]
+          ],
+          "after": [
+            [
+              -2,
+              -2,
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "address": 201674,
+          "before": [
+            [
+              -2,
+              -9,
+              3,
+              8
+            ]
+          ],
+          "after": [
+            [
+              0,
+              -3,
+              1,
+              2
+            ]
+          ]
+        },
+        {
+          "address": 202960,
+          "before": [
+            [
+              -2,
+              -11,
+              2,
+              6
+            ]
+          ],
+          "after": [
+            [
+              -1,
+              -5,
+              1,
+              0
+            ]
+          ]
+        }
+      ],
+      "small": [
+        {
+          "name": "4.u46",
+          "patches": [
+            {
+              "offset": 99222,
+              "data": "000001"
+            },
+            {
+              "offset": 99786,
+              "data": "ff"
+            },
+            {
+              "offset": 99788,
+              "data": "01"
+            },
+            {
+              "offset": 100126,
+              "data": "fe"
+            },
+            {
+              "offset": 100128,
+              "data": "01"
+            },
+            {
+              "offset": 100838,
+              "data": "fd"
+            },
+            {
+              "offset": 100840,
+              "data": "02"
+            },
+            {
+              "offset": 101480,
+              "data": "ff"
+            },
+            {
+              "offset": 101482,
+              "data": "01"
+            }
+          ]
+        },
+        {
+          "name": "5.u39",
+          "patches": [
+            {
+              "offset": 99222,
+              "data": "fe"
+            },
+            {
+              "offset": 99224,
+              "data": "01"
+            },
+            {
+              "offset": 99786,
+              "data": "fd"
+            },
+            {
+              "offset": 99788,
+              "data": "02"
+            },
+            {
+              "offset": 100124,
+              "data": "fe"
+            },
+            {
+              "offset": 100126,
+              "data": "02"
+            },
+            {
+              "offset": 100836,
+              "data": "000001"
+            },
+            {
+              "offset": 101480,
+              "data": "fb"
+            },
+            {
+              "offset": 101482,
+              "data": "00"
+            }
+          ]
+        }
+      ]
+    },
+    "gunbird2ab": {
+      "verified_small": true,
+      "runtime_small": true,
+      "restore": [
+        {
+          "name": "1_prog_h.u17",
+          "patches": [
+            {
+              "offset": 256,
+              "data": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+            },
+            {
+              "offset": 310,
+              "data": "0000000000000000000000000000"
+            },
+            {
+              "offset": 326,
+              "data": "0000000000000000"
+            },
+            {
+              "offset": 337,
+              "data": "000000"
+            },
+            {
+              "offset": 38060,
+              "data": "fd55489029d303e4"
+            }
+          ]
+        },
+        {
+          "name": "2_prog_l.u16",
+          "patches": [
+            {
+              "offset": 256,
+              "data": "000000000000000000"
+            },
+            {
+              "offset": 266,
+              "data": "000000"
+            },
+            {
+              "offset": 270,
+              "data": "000000"
+            },
+            {
+              "offset": 274,
+              "data": "000000"
+            },
+            {
+              "offset": 278,
+              "data": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+            },
+            {
+              "offset": 324,
+              "data": "00"
+            },
+            {
+              "offset": 326,
+              "data": "000000000000000000"
+            },
+            {
+              "offset": 336,
+              "data": "00000000"
+            },
+            {
+              "offset": 38060,
+              "data": "59555e050b43"
+            }
+          ]
+        }
+      ],
+      "sh2": {
+        "pool": 100976844,
+        "hooks": [
+          91008
+        ]
+      },
+      "small": []
+    },
+    "s1945ab": {
+      "verified_small": true,
+      "runtime_small": false,
+      "restore": [
+        {
+          "name": "2s.u40",
+          "patches": [
+            {
+              "offset": 384,
+              "data": "0000000000000000"
+            },
+            {
+              "offset": 393,
+              "data": "0000000000"
+            },
+            {
+              "offset": 399,
+              "data": "00000000000000000000"
+            },
+            {
+              "offset": 410,
+              "data": "00"
+            },
+            {
+              "offset": 412,
+              "data": "00"
+            },
+            {
+              "offset": 414,
+              "data": "00"
+            },
+            {
+              "offset": 416,
+              "data": "0000000000"
+            },
+            {
+              "offset": 424,
+              "data": "0000"
+            },
+            {
+              "offset": 428,
+              "data": "0000"
+            },
+            {
+              "offset": 21284,
+              "data": "023fd2fe"
+            }
+          ]
+        },
+        {
+          "name": "3s.u41",
+          "patches": [
+            {
+              "offset": 384,
+              "data": "820582058205820582058205820582058205820582058205820582058205820582058205820582058205820582058205"
+            },
+            {
+              "offset": 21284,
+              "data": "ba4e8f54"
+            }
+          ]
+        }
+      ],
+      "rectangles": [
+        {
+          "address": 251620,
+          "before": [
+            [
+              -5,
+              0,
+              5,
+              2
+            ],
+            [
+              -2,
+              -7,
+              2,
+              4
+            ]
+          ],
+          "after": [
+            [
+              -2,
+              -1,
+              2,
+              0
+            ],
+            [
+              -1,
+              -3,
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "address": 252148,
+          "before": [
+            [
+              -4,
+              0,
+              4,
+              2
+            ],
+            [
+              -1,
+              -7,
+              1,
+              4
+            ]
+          ],
+          "after": [
+            [
+              -1,
+              -1,
+              1,
+              0
+            ],
+            [
+              0,
+              -3,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "address": 253108,
+          "before": [
+            [
+              -4,
+              0,
+              4,
+              2
+            ],
+            [
+              -1,
+              -6,
+              1,
+              3
+            ]
+          ],
+          "after": [
+            [
+              -1,
+              -1,
+              1,
+              0
+            ],
+            [
+              0,
+              -3,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "address": 254084,
+          "before": [
+            [
+              -3,
+              0,
+              3,
+              2
+            ],
+            [
+              -1,
+              -6,
+              1,
+              4
+            ]
+          ],
+          "after": [
+            [
+              -1,
+              -1,
+              1,
+              0
+            ],
+            [
+              0,
+              -3,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "address": 254612,
+          "before": [
+            [
+              -4,
+              0,
+              4,
+              3
+            ],
+            [
+              -1,
+              -5,
+              1,
+              4
+            ]
+          ],
+          "after": [
+            [
+              -1,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              -2,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "address": 255572,
+          "before": [
+            [
+              -4,
+              -6,
+              4,
+              -4
+            ],
+            [
+              -1,
+              -6,
+              1,
+              6
+            ]
+          ],
+          "after": [
+            [
+              -1,
+              -2,
+              1,
+              -1
+            ],
+            [
+              0,
+              -2,
+              0,
+              2
+            ]
+          ]
+        }
+      ],
+      "small": [
+        {
+          "name": "2s.u40",
+          "patches": [
+            {
+              "offset": 125810,
+              "data": "fe"
+            },
+            {
+              "offset": 125812,
+              "data": "02"
+            },
+            {
+              "offset": 125814,
+              "data": "ff"
+            },
+            {
+              "offset": 125816,
+              "data": "01"
+            },
+            {
+              "offset": 126074,
+              "data": "ff"
+            },
+            {
+              "offset": 126076,
+              "data": "01"
+            },
+            {
+              "offset": 126078,
+              "data": "000000"
+            },
+            {
+              "offset": 126554,
+              "data": "ff"
+            },
+            {
+              "offset": 126556,
+              "data": "01"
+            },
+            {
+              "offset": 126558,
+              "data": "000000"
+            },
+            {
+              "offset": 127042,
+              "data": "ff"
+            },
+            {
+              "offset": 127044,
+              "data": "01"
+            },
+            {
+              "offset": 127046,
+              "data": "000000"
+            },
+            {
+              "offset": 127306,
+              "data": "ff"
+            },
+            {
+              "offset": 127308,
+              "data": "01"
+            },
+            {
+              "offset": 127310,
+              "data": "000000"
+            },
+            {
+              "offset": 127786,
+              "data": "ff"
+            },
+            {
+              "offset": 127788,
+              "data": "01"
+            },
+            {
+              "offset": 127790,
+              "data": "000000"
+            }
+          ]
+        },
+        {
+          "name": "3s.u41",
+          "patches": [
+            {
+              "offset": 125810,
+              "data": "ffff00"
+            },
+            {
+              "offset": 125814,
+              "data": "fd"
+            },
+            {
+              "offset": 125816,
+              "data": "00"
+            },
+            {
+              "offset": 126074,
+              "data": "ffff00"
+            },
+            {
+              "offset": 126078,
+              "data": "fd"
+            },
+            {
+              "offset": 126080,
+              "data": "00"
+            },
+            {
+              "offset": 126554,
+              "data": "ffff00"
+            },
+            {
+              "offset": 126558,
+              "data": "fd"
+            },
+            {
+              "offset": 126560,
+              "data": "00"
+            },
+            {
+              "offset": 127042,
+              "data": "ffff00"
+            },
+            {
+              "offset": 127046,
+              "data": "fd"
+            },
+            {
+              "offset": 127048,
+              "data": "01"
+            },
+            {
+              "offset": 127308,
+              "data": "01"
+            },
+            {
+              "offset": 127310,
+              "data": "fe"
+            },
+            {
+              "offset": 127312,
+              "data": "01"
+            },
+            {
+              "offset": 127786,
+              "data": "fe"
+            },
+            {
+              "offset": 127788,
+              "data": "ff"
+            },
+            {
+              "offset": 127790,
+              "data": "fe"
+            },
+            {
+              "offset": 127792,
+              "data": "02"
+            }
+          ]
+        }
+      ]
+    },
+    "s1945iiab": {
+      "verified_small": true,
+      "runtime_small": true,
+      "restore": [
+        {
+          "name": "1_prog_h.u17",
+          "patches": [
+            {
+              "offset": 256,
+              "data": "00000000000000000000000000000000000000000000000000000000000000000000000000"
+            },
+            {
+              "offset": 294,
+              "data": "00000000000000000000000000000000000000000000"
+            },
+            {
+              "offset": 30670,
+              "data": "41d20173fd04"
+            }
+          ]
+        },
+        {
+          "name": "2_prog_l.u18",
+          "patches": [
+            {
+              "offset": 256,
+              "data": "000000000000000000"
+            },
+            {
+              "offset": 266,
+              "data": "000000"
+            },
+            {
+              "offset": 270,
+              "data": "000000"
+            },
+            {
+              "offset": 274,
+              "data": "000000000000000000000000000000000000000000000000000000000000000000"
+            },
+            {
+              "offset": 308,
+              "data": "0000000000000000"
+            },
+            {
+              "offset": 30668,
+              "data": "34e02163312240d2"
+            }
+          ]
+        }
+      ],
+      "small": []
+    },
+    "s1945iiiab": {
+      "verified_small": true,
+      "runtime_small": true,
+      "restore": [
+        {
+          "name": "1_progh.u17",
+          "patches": [
+            {
+              "offset": 256,
+              "data": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+            },
+            {
+              "offset": 36662,
+              "data": "e364264ff66e"
+            }
+          ]
+        },
+        {
+          "name": "2_progl.u16",
+          "patches": [
+            {
+              "offset": 256,
+              "data": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+            },
+            {
+              "offset": 307,
+              "data": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+            },
+            {
+              "offset": 36660,
+              "data": "85bee3642faf"
+            }
+          ]
+        }
+      ],
+      "sh2": {
+        "pool": 101088060,
+        "hooks": [
+          89066
+        ]
+      },
+      "small": []
+    },
+    "s1945pab": {
+      "verified_small": true,
+      "runtime_small": false,
+      "restore": [
+        {
+          "name": "254-p1.p1",
+          "patches": [
+            {
+              "offset": 74602,
+              "data": "7c2701"
+            },
+            {
+              "offset": 74606,
+              "data": "a2262000"
+            },
+            {
+              "offset": 1048320,
+              "data": "000000"
+            },
+            {
+              "offset": 1048324,
+              "data": "0000"
+            },
+            {
+              "offset": 1048327,
+              "data": "0000"
+            },
+            {
+              "offset": 1048330,
+              "data": "000000"
+            },
+            {
+              "offset": 1048334,
+              "data": "00000000"
+            },
+            {
+              "offset": 1048340,
+              "data": "00000000"
+            },
+            {
+              "offset": 1048345,
+              "data": "00"
+            },
+            {
+              "offset": 1048347,
+              "data": "0000"
+            },
+            {
+              "offset": 1048350,
+              "data": "000000"
+            },
+            {
+              "offset": 1048354,
+              "data": "0000000000"
+            },
+            {
+              "offset": 1048360,
+              "data": "0000000000000000000000"
+            },
+            {
+              "offset": 1048372,
+              "data": "000000"
+            },
+            {
+              "offset": 1048377,
+              "data": "0000"
+            },
+            {
+              "offset": 1048380,
+              "data": "000000"
+            },
+            {
+              "offset": 1048384,
+              "data": "00"
+            },
+            {
+              "offset": 1048386,
+              "data": "000000"
+            },
+            {
+              "offset": 1048390,
+              "data": "0000000000"
+            },
+            {
+              "offset": 1048396,
+              "data": "000000"
+            },
+            {
+              "offset": 1048400,
+              "data": "000000"
+            },
+            {
+              "offset": 1048404,
+              "data": "0000"
+            }
+          ]
+        }
+      ],
+      "small": [
+        {
+          "name": "254-p1.p1",
+          "patches": [
+            {
+              "offset": 72740,
+              "data": "f94e0f"
+            },
+            {
+              "offset": 72744,
+              "data": "00fc714e"
+            },
+            {
+              "offset": 72826,
+              "data": "f94e0f"
+            },
+            {
+              "offset": 72830,
+              "data": "a0fc"
+            },
+            {
+              "offset": 1047552,
+              "data": "e748e0f06f2020"
+            },
+            {
+              "offset": 1047560,
+              "data": "6f222c"
+            },
+            {
+              "offset": 1047564,
+              "data": "8042283008"
+            },
+            {
+              "offset": 1047570,
+              "data": "689004"
+            },
+            {
+              "offset": 1047574,
+              "data": "fc8003"
+            },
+            {
+              "offset": 1047578,
+              "data": "283204"
+            },
+            {
+              "offset": 1047582,
+              "data": "40d269b208"
+            },
+            {
+              "offset": 1047589,
+              "data": "6c4c"
+            },
+            {
+              "offset": 1047592,
+              "data": "283208"
+            },
+            {
+              "offset": 1047596,
+              "data": "409269b204"
+            },
+            {
+              "offset": 1047603,
+              "data": "6f3e"
+            },
+            {
+              "offset": 1047606,
+              "data": "804228300a"
+            },
+            {
+              "offset": 1047612,
+              "data": "689006"
+            },
+            {
+              "offset": 1047616,
+              "data": "fc8003"
+            },
+            {
+              "offset": 1047620,
+              "data": "283206"
+            },
+            {
+              "offset": 1047624,
+              "data": "40d269b20a"
+            },
+            {
+              "offset": 1047631,
+              "data": "6c22"
+            },
+            {
+              "offset": 1047634,
+              "data": "28320a"
+            },
+            {
+              "offset": 1047638,
+              "data": "409269b206"
+            },
+            {
+              "offset": 1047645,
+              "data": "6f14"
+            },
+            {
+              "offset": 1047648,
+              "data": "df4c0f07e74838"
+            },
+            {
+              "offset": 1047656,
+              "data": "6f2210"
+            },
+            {
+              "offset": 1047660,
+              "data": "f94e01"
+            },
+            {
+              "offset": 1047664,
+              "data": "2c1cdf4c0f07"
+            },
+            {
+              "offset": 1047671,
+              "data": "70754e"
+            },
+            {
+              "offset": 1047712,
+              "data": "e748e0f06f2020"
+            },
+            {
+              "offset": 1047720,
+              "data": "6f222c"
+            },
+            {
+              "offset": 1047724,
+              "data": "8042283008"
+            },
+            {
+              "offset": 1047730,
+              "data": "689004"
+            },
+            {
+              "offset": 1047734,
+              "data": "fc8003"
+            },
+            {
+              "offset": 1047738,
+              "data": "283204"
+            },
+            {
+              "offset": 1047742,
+              "data": "40d269b208"
+            },
+            {
+              "offset": 1047749,
+              "data": "6c4a"
+            },
+            {
+              "offset": 1047752,
+              "data": "283208"
+            },
+            {
+              "offset": 1047756,
+              "data": "409269b204"
+            },
+            {
+              "offset": 1047763,
+              "data": "6f3c"
+            },
+            {
+              "offset": 1047766,
+              "data": "804228300a"
+            },
+            {
+              "offset": 1047772,
+              "data": "689006"
+            },
+            {
+              "offset": 1047776,
+              "data": "fc8003"
+            },
+            {
+              "offset": 1047780,
+              "data": "283206"
+            },
+            {
+              "offset": 1047784,
+              "data": "40d269b20a"
+            },
+            {
+              "offset": 1047791,
+              "data": "6c20"
+            },
+            {
+              "offset": 1047794,
+              "data": "28320a"
+            },
+            {
+              "offset": 1047798,
+              "data": "409269b206"
+            },
+            {
+              "offset": 1047805,
+              "data": "6f12"
+            },
+            {
+              "offset": 1047808,
+              "data": "df4c0f07394a10"
+            },
+            {
+              "offset": 1047816,
+              "data": "2503f94e01"
+            },
+            {
+              "offset": 1047822,
+              "data": "801cdf4c0f07"
+            },
+            {
+              "offset": 1047829,
+              "data": "70754e"
+            }
+          ]
+        }
+      ]
+    },
+    "tengaiab": {
+      "verified_small": true,
+      "runtime_small": false,
+      "restore": [
+        {
+          "name": "5-u40.bin",
+          "patches": [
+            {
+              "offset": 26260,
+              "data": "ba4e8f54"
+            },
+            {
+              "offset": 524160,
+              "data": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+            }
+          ]
+        },
+        {
+          "name": "4-u41.bin",
+          "patches": [
+            {
+              "offset": 26258,
+              "data": "023f08"
+            },
+            {
+              "offset": 524160,
+              "data": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+            }
+          ]
+        }
+      ],
+      "rectangles": [
+        {
+          "address": 639944,
+          "before": [
+            [
+              -3,
+              -4,
+              3,
+              3
+            ]
+          ],
+          "after": [
+            [
+              -1,
+              -2,
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "address": 640172,
+          "before": [
+            [
+              -4,
+              -5,
+              4,
+              4
+            ]
+          ],
+          "after": [
+            [
+              -1,
+              -2,
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "address": 640400,
+          "before": [
+            [
+              -5,
+              -4,
+              4,
+              4
+            ]
+          ],
+          "after": [
+            [
+              -2,
+              -1,
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "address": 640628,
+          "before": [
+            [
+              -3,
+              -4,
+              3,
+              4
+            ]
+          ],
+          "after": [
+            [
+              -1,
+              -1,
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "address": 640856,
+          "before": [
+            [
+              -3,
+              -3,
+              2,
+              3
+            ]
+          ],
+          "after": [
+            [
+              -1,
+              -1,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "address": 641084,
+          "before": [
+            [
+              -3,
+              -4,
+              4,
+              4
+            ]
+          ],
+          "after": [
+            [
+              -1,
+              -1,
+              2,
+              1
+            ]
+          ]
+        }
+      ],
+      "small": [
+        {
+          "name": "5-u40.bin",
+          "patches": [
+            {
+              "offset": 319972,
+              "data": "ff"
+            },
+            {
+              "offset": 319974,
+              "data": "01"
+            },
+            {
+              "offset": 320086,
+              "data": "ff"
+            },
+            {
+              "offset": 320088,
+              "data": "01"
+            },
+            {
+              "offset": 320200,
+              "data": "fe"
+            },
+            {
+              "offset": 320202,
+              "data": "01"
+            },
+            {
+              "offset": 320314,
+              "data": "ff"
+            },
+            {
+              "offset": 320316,
+              "data": "01"
+            },
+            {
+              "offset": 320428,
+              "data": "ff"
+            },
+            {
+              "offset": 320430,
+              "data": "00"
+            },
+            {
+              "offset": 320542,
+              "data": "ff"
+            },
+            {
+              "offset": 320544,
+              "data": "02"
+            }
+          ]
+        },
+        {
+          "name": "4-u41.bin",
+          "patches": [
+            {
+              "offset": 319972,
+              "data": "fe"
+            },
+            {
+              "offset": 319974,
+              "data": "01"
+            },
+            {
+              "offset": 320086,
+              "data": "fe"
+            },
+            {
+              "offset": 320088,
+              "data": "01"
+            },
+            {
+              "offset": 320200,
+              "data": "ff"
+            },
+            {
+              "offset": 320202,
+              "data": "01"
+            },
+            {
+              "offset": 320314,
+              "data": "ff"
+            },
+            {
+              "offset": 320316,
+              "data": "01"
+            },
+            {
+              "offset": 320428,
+              "data": "ff"
+            },
+            {
+              "offset": 320430,
+              "data": "01"
+            },
+            {
+              "offset": 320542,
+              "data": "ff"
+            },
+            {
+              "offset": 320544,
+              "data": "01"
+            }
+          ]
+        }
+      ]
+    },
+    "dragnblzab": {
+      "verified_small": true,
+      "runtime_small": true,
+      "restore": [
+        {
+          "name": "2prog_h.u21",
+          "patches": [
+            {
+              "offset": 256,
+              "data": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+            },
+            {
+              "offset": 510,
+              "data": "ffff"
+            },
+            {
+              "offset": 39316,
+              "data": "e364264febae"
+            }
+          ]
+        },
+        {
+          "name": "1prog_l.u22",
+          "patches": [
+            {
+              "offset": 256,
+              "data": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+            },
+            {
+              "offset": 307,
+              "data": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+            },
+            {
+              "offset": 510,
+              "data": "ffff"
+            },
+            {
+              "offset": 39314,
+              "data": "06bee364f66df66e"
+            }
+          ]
+        }
+      ],
+      "sh2": {
+        "pool": 101083596,
+        "hooks": [
+          93640
+        ]
+      },
+      "small": []
+    },
+    "sbomber": {
+      "verified_small": true,
+      "runtime_small": true,
+      "auto_available": false,
+      "restore": [],
+      "small": []
+    },
+    "ddonpach": {
+      "verified_small": false,
+      "runtime_auto": true,
+      "independent_dot": true,
+      "restore": [],
+      "small": []
+    },
+    "esprade": {
+      "verified_small": false,
+      "runtime_auto": true,
+      "independent_dot": true,
+      "restore": [],
+      "small": []
+    },
+    "donpachi": {
+      "verified_small": false,
+      "runtime_auto": true,
+      "independent_dot": true,
+      "restore": [],
+      "small": []
+    },
+    "guwange": {
+      "verified_small": false,
+      "runtime_auto": true,
+      "independent_dot": true,
+      "restore": [],
+      "small": []
+    },
+    "ddp3": {
+      "verified_small": false,
+      "runtime_auto": true,
+      "independent_dot": true,
+      "restore": [],
+      "small": []
+    },
+    "ddpdojblkb": {
+      "verified_small": false,
+      "runtime_auto": true,
+      "independent_dot": true,
+      "restore": [],
+      "small": []
+    },
+    "espgal": {
+      "verified_small": false,
+      "runtime_auto": true,
+      "independent_dot": true,
+      "restore": [],
+      "small": []
+    },
+    "ket": {
+      "verified_small": false,
+      "runtime_auto": true,
+      "independent_dot": true,
+      "restore": [],
+      "small": []
+    },
+    "progearu": {
+      "verified_small": false,
+      "runtime_auto": true,
+      "independent_dot": true,
+      "restore": [],
+      "small": []
+    },
+    "feversos": {
+      "verified_small": false,
+      "runtime_auto": true,
+      "independent_dot": true,
+      "restore": [],
+      "small": []
+    },
+    "ddp2": {
+      "verified_small": false,
+      "runtime_auto": true,
+      "independent_dot": true,
+      "restore": [],
+      "small": []
+    },
+    "agallet": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "classic.lua",
+      "restore": [],
+      "small": []
+    },
+    "rtype": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_script": "classic.lua",
+      "restore": [],
+      "small": []
+    },
+    "rtype2": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_script": "classic.lua",
+      "restore": [],
+      "small": []
+    },
+    "imgfight": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_script": "classic.lua",
+      "restore": [],
+      "small": []
+    },
+    "mysticri": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_script": "classic.lua",
+      "restore": [],
+      "small": []
+    },
+    "inthunt": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_script": "classic.lua",
+      "restore": [],
+      "small": []
+    },
+    "3wonders": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_script": "classic.lua",
+      "restore": [],
+      "small": []
+    },
+    "dimahoo": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "classic.lua",
+      "restore": [],
+      "small": []
+    },
+    "bbakraid": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "classic.lua",
+      "restore": [],
+      "small": []
+    },
+    "flytiger": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "classic.lua",
+      "restore": [],
+      "small": []
+    },
+    "19xx": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "classic.lua",
+      "restore": [],
+      "small": []
+    },
+    "rtypeleo": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_script": "classic.lua",
+      "restore": [],
+      "small": []
+    },
+    "gunsmoke": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_script": "classic.lua",
+      "restore": [],
+      "small": []
+    },
+    "bchopper": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_script": "classic.lua",
+      "restore": [],
+      "small": []
+    },
+    "brvblade": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_script": "classic.lua",
+      "restore": [],
+      "small": []
+    },
+    "blswhstl": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_script": "batch2.lua",
+      "restore": [],
+      "small": []
+    },
+    "thndrx2": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_script": "batch2.lua",
+      "restore": [],
+      "small": []
+    },
+    "salamand": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_script": "batch2.lua",
+      "restore": [],
+      "small": []
+    },
+    "gradius3": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_script": "batch2.lua",
+      "restore": [],
+      "small": []
+    },
+    "vulcan": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_script": "batch2.lua",
+      "restore": [],
+      "small": []
+    },
+    "gametngk": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "batch2.lua",
+      "restore": [],
+      "small": []
+    },
+    "p47aces": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "batch2.lua",
+      "restore": [],
+      "small": []
+    },
+    "thunderx": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_script": "batch2.lua",
+      "restore": [],
+      "small": []
+    },
+    "parodius": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "batch2.lua",
+      "restore": [],
+      "small": []
+    },
+    "xexex": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_script": "batch2.lua",
+      "restore": [],
+      "small": []
+    },
+    "fantjour": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "batch2.lua",
+      "restore": [],
+      "small": []
+    },
+    "nemesis": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_script": "batch2.lua",
+      "restore": [],
+      "small": []
+    },
+    "p47": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_script": "batch2.lua",
+      "restore": [],
+      "small": []
+    },
+    "sexyparo": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "batch2.lua",
+      "restore": [],
+      "small": []
+    },
+    "salmndr2": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_script": "batch2.lua",
+      "restore": [],
+      "small": []
+    },
+    "edf": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_script": "batch2.lua",
+      "restore": [],
+      "small": []
+    },
+    "airbustr": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_script": "batch2.lua",
+      "restore": [],
+      "small": []
+    },
+    "aerofgts": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "batch3.lua",
+      "restore": [],
+      "small": []
+    },
+    "argus": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_script": "batch3.lua",
+      "restore": [],
+      "small": []
+    },
+    "dblewing": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "batch3.lua",
+      "restore": [],
+      "small": []
+    },
+    "hachamf": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "batch3.lua",
+      "restore": [],
+      "small": []
+    },
+    "tdragon": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "batch3.lua",
+      "restore": [],
+      "small": []
+    },
+    "tdragon2": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "batch3.lua",
+      "restore": [],
+      "small": []
+    },
+    "turtship": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "batch3.lua",
+      "restore": [],
+      "small": []
+    },
+    "valtric": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "batch3.lua",
+      "restore": [],
+      "small": [],
+      "auto_label": "自动跳跃"
+    },
+    "zedblade": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "batch3.lua",
+      "restore": [],
+      "small": []
+    },
+    "batrider": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "batch4.lua",
+      "restore": [],
+      "small": []
+    },
+    "bgaregga": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "batch4.lua",
+      "restore": [],
+      "small": []
+    },
+    "cairblad": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "batch4.lua",
+      "restore": [],
+      "small": [],
+      "auto_label": "自动清弹（后卫）"
+    },
+    "kingdmgp": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "batch4.lua",
+      "restore": [],
+      "small": []
+    },
+    "sokyugrt": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "batch4.lua",
+      "restore": [],
+      "small": []
+    },
+    "sstriker": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "batch4.lua",
+      "restore": [],
+      "small": []
+    },
+    "raiden": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "batch5.lua",
+      "restore": [],
+      "small": [],
+      "auto_label": "自动投雷"
+    },
+    "raiden2": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "batch5.lua",
+      "restore": [],
+      "small": []
+    },
+    "raiden2dx": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "batch5.lua",
+      "restore": [],
+      "small": []
+    },
+    "rdft": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "batch5.lua",
+      "restore": [],
+      "small": []
+    },
+    "rdft2": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "batch5.lua",
+      "restore": [],
+      "small": []
+    },
+    "rfjet": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "batch5.lua",
+      "restore": [],
+      "small": []
+    },
+    "viprp1": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "batch5.lua",
+      "restore": [],
+      "small": []
+    },
+    "prehisle": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_script": "batch6.lua",
+      "restore": [],
+      "small": []
+    },
+    "twineagl": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "batch6.lua",
+      "restore": [],
+      "small": []
+    },
+    "twineag2": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "batch6.lua",
+      "restore": [],
+      "small": []
+    },
+    "asuka": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "batch7.lua",
+      "restore": [],
+      "small": []
+    },
+    "twinhawk": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "twinhawk.lua",
+      "restore": [],
+      "small": []
+    },
+    "ashura": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "ashura.lua",
+      "restore": [],
+      "small": []
+    },
+    "airass": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "airass.lua",
+      "restore": [],
+      "small": []
+    },
+    "chukatai": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_script": "chukatai.lua",
+      "restore": [],
+      "small": []
+    },
+    "ryujin": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "ryujin.lua",
+      "restore": [],
+      "small": []
+    },
+    "cotton": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "cotton.lua",
+      "restore": [],
+      "small": [],
+      "auto_label": "自动蓝魔法护罩"
+    },
+    "metalb": {
+      "verified_small": false,
+      "runtime_small": false,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "metalb.lua",
+      "restore": [],
+      "small": [],
+      "native_point": true,
+      "runtime_layer": true,
+      "auto_label": "自动满能量防御"
+    },
+    "megablst": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_script": "megablst.lua",
+      "restore": [],
+      "small": []
+    },
+    "syvalion": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_script": "syvalion.lua",
+      "restore": [],
+      "small": []
+    },
+    "gunfront": {
+      "verified_small": false,
+      "runtime_small": false,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "gunfront.lua",
+      "restore": [],
+      "small": [],
+      "native_point": true,
+      "runtime_layer": true,
+      "auto_label": "自动投雷"
+    },
+    "masterw": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_layer": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_script": "masterw.lua",
+      "restore": [],
+      "small": []
+    },
+    "gseeker": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "gseeker.lua",
+      "restore": [],
+      "small": [],
+      "auto_label": "自动投雷"
+    },
+    "insectx": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_script": "insectx.lua",
+      "restore": [],
+      "small": []
+    },
+    "fhawk": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "fhawk.lua",
+      "restore": [],
+      "small": []
+    },
+    "gekiridn": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "gekiridn.lua",
+      "restore": [],
+      "small": []
+    },
+    "gunlock": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "gunlock.lua",
+      "restore": [],
+      "small": []
+    },
+    "dariusg": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "dariusg.lua",
+      "restore": [],
+      "small": []
+    },
+    "misncrft": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "misncrft.lua",
+      "restore": [],
+      "small": []
+    },
+    "darius": {
+      "verified_small": false,
+      "runtime_small": false,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "darius.lua",
+      "restore": [],
+      "small": []
+    },
+    "darius2": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "darius2.lua",
+      "restore": [],
+      "small": []
+    },
+    "cotton2": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": false,
+      "runtime_script": "cotton2.lua",
+      "restore": [],
+      "small": [],
+      "auto_label": "自动魔法"
+    },
+    "cottonbm": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": false,
+      "runtime_script": "cottonbm.lua",
+      "restore": [],
+      "small": [],
+      "auto_label": "自动换人"
+    },
+    "raycris": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": false,
+      "runtime_script": "raycris.lua",
+      "restore": [],
+      "small": []
+    },
+    "raystorm": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "raystorm.lua",
+      "restore": [],
+      "small": [],
+      "auto_label": "自动满能量雷"
+    },
+    "gdarius2": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "gdarius2.lua",
+      "restore": [],
+      "small": [],
+      "auto_label": "自动牺牲捕获机"
+    },
+    "sonicwi2": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "sonicwi.lua",
+      "restore": [],
+      "small": [],
+      "auto_label": "自动炸弹"
+    },
+    "sonicwi3": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "sonicwi.lua",
+      "restore": [],
+      "small": [],
+      "auto_label": "自动炸弹"
+    },
+    "tigerh": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "tigerh.lua",
+      "restore": [],
+      "small": [],
+      "auto_label": "机身命中自动雷"
+    },
+    "fshark": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "fshark.lua",
+      "restore": [],
+      "small": [],
+      "auto_label": "自动炸弹"
+    },
+    "twincobr": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "twincobr.lua",
+      "restore": [],
+      "small": [],
+      "auto_label": "自动炸弹"
+    },
+    "fireshrk": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "fireshrk.lua",
+      "restore": [],
+      "small": [],
+      "auto_label": "自动炸弹"
+    },
+    "truxton": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "truxton.lua",
+      "restore": [],
+      "small": [],
+      "auto_label": "自动炸弹"
+    },
+    "vimana": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "vimana.lua",
+      "restore": [],
+      "small": [],
+      "auto_label": "自动炸弹"
+    },
+    "outzone": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "outzone.lua",
+      "restore": [],
+      "small": [],
+      "auto_label": "自动炸弹"
+    },
+    "hellfire": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "hellfire.lua",
+      "restore": [],
+      "small": []
+    },
+    "zerowing": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "zerowing.lua",
+      "restore": [],
+      "small": []
+    },
+    "alcon": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "alcon.lua",
+      "restore": [],
+      "small": [],
+      "auto_label": "自动护盾"
+    },
+    "grindstm": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "grindstm.lua",
+      "restore": [],
+      "small": [],
+      "auto_label": "自动炸弹"
+    },
+    "truxton2": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "truxton2.lua",
+      "restore": [],
+      "small": [],
+      "auto_label": "自动炸弹"
+    },
+    "acrobatm": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_script": "acrobatm.lua",
+      "restore": [],
+      "small": [],
+      "auto_label": "自动机翼挂雷"
+    },
+    "mustang": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "mustang.lua",
+      "restore": [],
+      "small": [],
+      "auto_label": "自动炸弹"
+    },
+    "batsugun": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "batsugun.lua",
+      "restore": [],
+      "small": [],
+      "auto_label": "自动炸弹"
+    },
+    "dogyuun": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "dogyuun.lua",
+      "restore": [],
+      "small": [],
+      "auto_label": "自动炸弹挂件"
+    },
+    "fstarfrc": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "fstarfrc.lua",
+      "restore": [],
+      "small": [],
+      "auto_label": "自动投弹"
+    },
+    "daioh": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "daioh.lua",
+      "restore": [],
+      "small": [],
+      "auto_label": "自动投弹"
+    },
+    "turbofrc": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "turbofrc.lua",
+      "restore": [],
+      "small": []
+    },
+    "galmedes": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "galmedes.lua",
+      "restore": [],
+      "small": []
+    },
+    "fixeight": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "fixeight.lua",
+      "restore": [],
+      "small": [],
+      "auto_label": "自动投弹"
+    },
+    "rabiolep": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "rabiolep.lua",
+      "restore": [],
+      "small": []
+    },
+    "blazstar": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "auto_label": "蓄力自动防御",
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "blazstar.lua",
+      "restore": [],
+      "small": []
+    },
+    "gemini": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "gemini.lua",
+      "restore": [],
+      "small": []
+    },
+    "preisle2": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": false,
+      "runtime_script": "preisle2.lua",
+      "restore": [],
+      "small": [],
+      "auto_label": "自动投弹"
+    },
+    "gigawing": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "gigawing.lua",
+      "restore": [],
+      "small": []
+    },
+    "mmatrix": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "mmatrix.lua",
+      "restore": [],
+      "small": []
+    },
+    "vasara": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "vasara.lua",
+      "restore": [],
+      "small": []
+    },
+    "vasara2": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "vasara2.lua",
+      "restore": [],
+      "small": []
+    },
+    "stmblade": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "stmblade.lua",
+      "restore": [],
+      "small": []
+    },
+    "shienryu": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "shienryu.lua",
+      "restore": [],
+      "small": []
+    },
+    "rsgun": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "rsgun.lua",
+      "restore": [],
+      "small": []
+    },
+    "omegaf": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "omegaf.lua",
+      "restore": [],
+      "small": []
+    },
+    "nightrai": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "nightrai.lua",
+      "restore": [],
+      "small": []
+    },
+    "gwing2": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "gwing2.lua",
+      "restore": [],
+      "small": []
+    },
+    "raidendxj": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "batch5.lua",
+      "restore": [],
+      "small": []
+    },
+    "hyprduel": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "hyprduel.lua",
+      "restore": [],
+      "small": []
+    },
+    "cyvernj": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "cyvernj.lua",
+      "restore": [],
+      "small": []
+    },
+    "viewpoin": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "viewpoin.lua",
+      "restore": [],
+      "small": []
+    },
+    "xmultipl": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_layer": true,
+      "runtime_script": "xmultipl.lua",
+      "restore": [],
+      "small": []
+    },
+    "ecofghtr": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": false,
+      "runtime_script": "ecofghtr.lua",
+      "restore": [],
+      "small": []
+    },
+    "varth": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": true,
+      "auto_available": true,
+      "independent_dot": true,
+      "runtime_layer": false,
+      "runtime_script": "varth.lua",
+      "restore": [],
+      "small": []
+    },
+    "xevious": {
+      "verified_small": true,
+      "runtime_small": true,
+      "runtime_auto": false,
+      "auto_available": false,
+      "independent_dot": true,
+      "runtime_layer": false,
+      "runtime_script": "xevious.lua",
+      "restore": [],
+      "small": []
+    }
+  }
+}

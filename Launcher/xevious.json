@@ -1,0 +1,11 @@
+{
+  "display_name": "铁板阵 / Xevious",
+  "game_driver": "xevious",
+  "rom_file": "xevious.zip",
+  "rom_sha256": "f1c2f1d46ec5aaca56970ad5b16fd1e1bd146b02e1fcb1be8bbba79638395769",
+  "bios_file": [
+    "namco50.zip",
+    "namco51.zip",
+    "namco54.zip"
+  ]
+}

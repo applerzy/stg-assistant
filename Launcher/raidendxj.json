@@ -1,0 +1,9 @@
+{
+  "display_name": "雷电 DX / Raiden DX",
+  "game_driver": "raidendxj",
+  "rom_file": "raidendxj.zip",
+  "rom_sha256": "1e989b379fed12cad7d1a0275e7a9d71b7247a6a7e4480d9abec85652321ec76",
+  "bios_file": [
+    "raidendx.zip"
+  ]
+}

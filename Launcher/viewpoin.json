@@ -1,0 +1,9 @@
+{
+  "display_name": "观点战机 / Viewpoint",
+  "game_driver": "viewpoin",
+  "rom_file": "viewpoin.zip",
+  "rom_sha256": "2f72bce62158e9c1afde59cd22413fd0cbc26db96c1ddc86d0dcb7ef857d54b2",
+  "bios_file": [
+    "neogeo.zip"
+  ]
+}

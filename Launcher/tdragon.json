@@ -1,0 +1,7 @@
+{
+  "display_name": "Thunder Dragon (8th Jan. 1992, unprotected)",
+  "game_driver": "tdragon",
+  "rom_file": "tdragon.zip",
+  "rom_sha256": "f0b10acee1a44b9fbe8d5e768b600478c9b1a6b39f7cbc28c64dd8062399cf69",
+  "bios_file": "nmk004.zip"
+}

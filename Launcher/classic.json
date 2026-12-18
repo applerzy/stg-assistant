@@ -1,0 +1,777 @@
+{
+  "agallet": {
+    "players": [
+      {
+        "base": 1051984,
+        "x": 2,
+        "y": 4,
+        "scale": 128,
+        "port": ":IN0",
+        "active": {
+          "offset": 0,
+          "size": 2,
+          "mask": 32768,
+          "value": 32768
+        }
+      },
+      {
+        "base": 1052176,
+        "x": 2,
+        "y": 4,
+        "scale": 128,
+        "port": ":IN1",
+        "active": {
+          "offset": 0,
+          "size": 2,
+          "mask": 32768,
+          "value": 32768
+        }
+      }
+    ],
+    "extents": {
+      "offset": 16,
+      "pcs": [
+        65706,
+        65710,
+        65720,
+        65724
+      ]
+    },
+    "defence": {
+      "hit": 4096,
+      "active": 32768,
+      "stock": 34,
+      "stock_size": 2,
+      "inv": 32,
+      "inv_size": 2,
+      "button": 32
+    }
+  },
+  "rtype": {
+    "players": [
+      {
+        "base": 262176,
+        "rect": [
+          56,
+          58,
+          60,
+          62
+        ],
+        "x_offset": 320,
+        "active": {
+          "offset": 0,
+          "size": 2,
+          "values": [
+            8231
+          ]
+        },
+        "y_origin": 384
+      }
+    ],
+    "patches": [
+      {
+        "address": 9546,
+        "before": "f9ff",
+        "after": "feff"
+      },
+      {
+        "address": 9555,
+        "before": "0800",
+        "after": "0300"
+      },
+      {
+        "address": 9564,
+        "before": "ffff",
+        "after": "0100"
+      },
+      {
+        "address": 9573,
+        "before": "0600",
+        "after": "0400"
+      }
+    ]
+  },
+  "rtype2": {
+    "players": [
+      {
+        "base": 917536,
+        "rect": [
+          56,
+          58,
+          60,
+          62
+        ],
+        "x_offset": 320,
+        "active": {
+          "offset": 0,
+          "size": 2,
+          "values": [
+            7913
+          ]
+        },
+        "y_origin": 384
+      }
+    ],
+    "patches": [
+      {
+        "address": 74964,
+        "before": "f9ff",
+        "after": "feff"
+      },
+      {
+        "address": 74973,
+        "before": "0800",
+        "after": "0300"
+      },
+      {
+        "address": 74982,
+        "before": "ffff",
+        "after": "0100"
+      },
+      {
+        "address": 74991,
+        "before": "0600",
+        "after": "0400"
+      }
+    ],
+    "ready": {
+      "address": 917504,
+      "size": 2,
+      "value": 3654
+    }
+  },
+  "imgfight": {
+    "players": [
+      {
+        "base": 655424,
+        "rect": [
+          56,
+          58,
+          60,
+          62
+        ],
+        "x_offset": 320,
+        "active": {
+          "offset": 0,
+          "size": 2,
+          "values": [
+            15030,
+            15063,
+            15103,
+            15133
+          ]
+        },
+        "y_origin": 384
+      }
+    ],
+    "bounds": [
+      [
+        56,
+        58
+      ],
+      [
+        60,
+        62
+      ]
+    ]
+  },
+  "mysticri": {
+    "players": [
+      {
+        "pointer": 952944,
+        "pointer_offset": 917504,
+        "x": 33,
+        "y": 36,
+        "dx": -2,
+        "dy": 8,
+        "x_offset": 96,
+        "y_origin": 376,
+        "active": {
+          "offset": 60,
+          "size": 2,
+          "mask": 65535,
+          "value": 21946
+        }
+      },
+      {
+        "pointer": 952946,
+        "pointer_offset": 917504,
+        "x": 33,
+        "y": 36,
+        "dx": -2,
+        "dy": 8,
+        "x_offset": 96,
+        "y_origin": 376,
+        "active": {
+          "offset": 60,
+          "size": 2,
+          "mask": 65535,
+          "value": 21946
+        }
+      }
+    ],
+    "patches": [
+      {
+        "address": 21952,
+        "before": "0600",
+        "after": "0200"
+      },
+      {
+        "address": 21954,
+        "before": "0400",
+        "after": "0100"
+      }
+    ],
+    "ready": {
+      "address": 952944,
+      "size": 2,
+      "pointer_offset": 917504,
+      "offset": 60,
+      "value": 21946
+    }
+  },
+  "inthunt": {
+    "players": [
+      {
+        "base": 920064,
+        "x": 33,
+        "y": 36,
+        "dy": -2,
+        "x_offset": 96,
+        "y_origin": 376,
+        "active": {
+          "offset": 60,
+          "size": 2,
+          "mask": 65535,
+          "value": 30931
+        }
+      },
+      {
+        "base": 919936,
+        "x": 33,
+        "y": 36,
+        "dy": -2,
+        "x_offset": 96,
+        "y_origin": 376,
+        "active": {
+          "offset": 60,
+          "size": 2,
+          "mask": 65535,
+          "value": 30931
+        }
+      }
+    ],
+    "patches": [
+      {
+        "address": 30935,
+        "before": "1000",
+        "after": "0500"
+      },
+      {
+        "address": 30937,
+        "before": "0400",
+        "after": "0100"
+      }
+    ],
+    "ready": {
+      "address": 920064,
+      "size": 2,
+      "value": 31803
+    }
+  },
+  "3wonders": {
+    "players": [
+      {
+        "base": 16717754,
+        "x": 32,
+        "y": 36,
+        "y_origin": 240,
+        "active": {
+          "offset": 0,
+          "size": 2,
+          "mask": 256,
+          "value": 256
+        },
+        "marker": {
+          "offset": 48,
+          "size": 4,
+          "value": 180370
+        }
+      },
+      {
+        "base": 16717914,
+        "x": 32,
+        "y": 36,
+        "y_origin": 240,
+        "active": {
+          "offset": 0,
+          "size": 2,
+          "mask": 256,
+          "value": 256
+        },
+        "marker": {
+          "offset": 48,
+          "size": 4,
+          "value": 180370
+        }
+      }
+    ],
+    "patches": [
+      {
+        "address": 180036,
+        "before": "fff6",
+        "after": "fffd"
+      },
+      {
+        "address": 180042,
+        "before": "fffc",
+        "after": "ffff"
+      },
+      {
+        "address": 180048,
+        "before": "0014",
+        "after": "0006"
+      },
+      {
+        "address": 180054,
+        "before": "0008",
+        "after": "0002"
+      }
+    ]
+  },
+  "dimahoo": {
+    "players": [
+      {
+        "base": 16715776,
+        "port": ":IN0",
+        "button": 32,
+        "active": {
+          "offset": 2,
+          "size": 2,
+          "mask": 32768,
+          "value": 32768
+        },
+        "x_offset": 64,
+        "y_offset": 16
+      },
+      {
+        "base": 16718848,
+        "port": ":IN0",
+        "button": 8192,
+        "active": {
+          "offset": 2,
+          "size": 2,
+          "mask": 32768,
+          "value": 32768
+        },
+        "x_offset": 64,
+        "y_offset": 16
+      }
+    ],
+    "defence": {
+      "flag": 72,
+      "hit": 8192,
+      "stock_pointer": 232,
+      "stock": 9,
+      "stock_size": 1,
+      "inv": 212,
+      "inv_size": 2,
+      "busy": {
+        "address": 9601626,
+        "size": 1
+      }
+    },
+    "native_bounds": {
+      "hurt_pointer": 256,
+      "x": 48,
+      "y": 50,
+      "primary_pcs": [
+        11966,
+        11972,
+        11982,
+        11988,
+        12846,
+        12854,
+        12864,
+        12872
+      ],
+      "secondary_pcs": [
+        10768,
+        10774,
+        10780,
+        10786
+      ],
+      "camera": 16774414,
+      "centres": [
+        [
+          8,
+          0
+        ],
+        [
+          -2,
+          0
+        ],
+        [
+          -3,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          -3,
+          0
+        ],
+        [
+          -5,
+          0
+        ]
+      ]
+    }
+  },
+  "bbakraid": {
+    "players": [
+      {
+        "base": 2113646,
+        "x": 108,
+        "y": 110,
+        "scale": 128,
+        "active": {
+          "offset": 0,
+          "size": 2,
+          "mask": 32768,
+          "value": 32768
+        }
+      },
+      {
+        "base": 2114128,
+        "x": 108,
+        "y": 110,
+        "scale": 128,
+        "active": {
+          "offset": 0,
+          "size": 2,
+          "mask": 32768,
+          "value": 32768
+        }
+      }
+    ],
+    "hurt_table": {
+      "first": 458752,
+      "last": 524287,
+      "pointer": 292,
+      "pcs": [
+        39912,
+        40192,
+        40214
+      ],
+      "camera": 2110704
+    },
+    "auto_patches": [
+      {
+        "address": 199376,
+        "before": "6600000a",
+        "after": "4e714e71"
+      },
+      {
+        "address": 40318,
+        "before": "6600000e",
+        "after": "4e714e71"
+      },
+      {
+        "address": 199380,
+        "before": "4a2d",
+        "after": "4a6d"
+      },
+      {
+        "address": 40322,
+        "before": "4a2d",
+        "after": "4a6d"
+      },
+      {
+        "address": 201752,
+        "before": "4a2e",
+        "after": "4a6e"
+      }
+    ],
+    "ready": {
+      "address": 2113646,
+      "size": 2,
+      "mask": 32768,
+      "value": 32768
+    }
+  },
+  "flytiger": {
+    "players": [
+      {
+        "base": 49152,
+        "port": ":P1",
+        "stock_address": 53898,
+        "active": {
+          "offset": 4,
+          "size": 1,
+          "mask": 3,
+          "value": 1
+        },
+        "busy_address": 54793
+      },
+      {
+        "base": 49920,
+        "port": ":P2",
+        "stock_address": 53899,
+        "active": {
+          "offset": 4,
+          "size": 1,
+          "mask": 3,
+          "value": 1
+        },
+        "busy_address": 54794
+      }
+    ],
+    "byte_extents": {
+      "pcs": [
+        6751,
+        6777,
+        6791,
+        6864
+      ],
+      "y_shift": 2,
+      "render_shift": 16
+    },
+    "defence": {
+      "flag": 4,
+      "flag_size": 1,
+      "hit": 2,
+      "active": 1,
+      "stock": 0,
+      "stock_size": 1,
+      "inv": 5,
+      "inv_size": 1,
+      "button": 32
+    },
+    "bullet_priority": true
+  },
+  "19xx": {
+    "players": [
+      {
+        "base": 16745028,
+        "active": {
+          "offset": 0,
+          "size": 1,
+          "mask": 255,
+          "value": 1
+        }
+      },
+      {
+        "base": 16745284,
+        "active": {
+          "offset": 0,
+          "size": 1,
+          "mask": 255,
+          "value": 1
+        }
+      }
+    ],
+    "offset_box": {
+      "first": 2097152,
+      "last": 2101247,
+      "camera": 16731646,
+      "pcs": [
+        58784,
+        58786,
+        58792,
+        58794,
+        62712,
+        62714,
+        62720,
+        62722,
+        63634,
+        63636,
+        63642,
+        63644,
+        67524,
+        67526,
+        67532,
+        67534
+      ]
+    },
+    "ready": {
+      "address": 16745028,
+      "size": 1,
+      "value": 1
+    },
+    "auto_patches": [
+      {
+        "address": 4190208,
+        "space": "opcodes",
+        "mirror_program": true,
+        "before": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "after": "48e7fffe4a6e00c6660000164eb900007ff84a6e00406b0000084cdf7fff4e754cdf7fff4eb90000e39c4ef9000089f6"
+      },
+      {
+        "address": 35312,
+        "space": "opcodes",
+        "mirror_program": true,
+        "before": "4eb90000e39c",
+        "after": "4ef9003ff000"
+      }
+    ]
+  },
+  "rtypeleo": {
+    "players": [
+      {
+        "base": 927728,
+        "x": 22,
+        "y": 24,
+        "scale": 64,
+        "active": {
+          "offset": 0,
+          "size": 2,
+          "values": [
+            3021,
+            3087
+          ]
+        }
+      },
+      {
+        "base": 927856,
+        "x": 22,
+        "y": 24,
+        "scale": 64,
+        "active": {
+          "offset": 0,
+          "size": 2,
+          "values": [
+            3021,
+            3087
+          ]
+        }
+      }
+    ],
+    "leo_box": {
+      "pcs": [
+        20059,
+        20064,
+        20081,
+        20087,
+        19815,
+        19820,
+        19830,
+        19836
+      ]
+    }
+  },
+  "gunsmoke": {
+    "players": [
+      {
+        "base": 61952,
+        "x": 2,
+        "y": 3,
+        "coord_size": 1,
+        "swap": true,
+        "active": {
+          "offset": 8,
+          "size": 1,
+          "mask": 255,
+          "value": 128
+        }
+      }
+    ],
+    "thresholds": {
+      "pcs": [
+        4074,
+        4090,
+        5596,
+        5610
+      ]
+    }
+  },
+  "bchopper": {
+    "players": [
+      {
+        "base": 655424,
+        "x": 4,
+        "y": 8,
+        "x_offset": 320,
+        "y_origin": 384,
+        "active": {
+          "offset": 0,
+          "size": 2,
+          "minimum": 15872,
+          "maximum": 16592
+        },
+        "health": 62
+      }
+    ],
+    "contact_box": true
+  },
+  "brvblade": {
+    "blade": true,
+    "players": [
+      {
+        "base": 2151297928,
+        "active": {
+          "offset": 0,
+          "size": 1,
+          "mask": 255,
+          "value": 5
+        }
+      },
+      {
+        "base": 2151297988,
+        "active": {
+          "offset": 0,
+          "size": 1,
+          "mask": 255,
+          "value": 4
+        }
+      }
+    ],
+    "patches": [
+      {
+        "address": 2149716602,
+        "before": "0b00",
+        "after": "0300"
+      },
+      {
+        "address": 2149716606,
+        "before": "0c00",
+        "after": "0400"
+      },
+      {
+        "address": 2149716610,
+        "before": "0a00",
+        "after": "0300"
+      },
+      {
+        "address": 2149716614,
+        "before": "0800",
+        "after": "0200"
+      },
+      {
+        "address": 2149716618,
+        "before": "0d00",
+        "after": "0400"
+      },
+      {
+        "address": 2149716622,
+        "before": "0b00",
+        "after": "0300"
+      }
+    ],
+    "ready": {
+      "address": 2149716600,
+      "size": 2,
+      "value": 16
+    }
+  }
+}

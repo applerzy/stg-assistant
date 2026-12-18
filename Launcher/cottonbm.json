@@ -1,0 +1,10 @@
+{
+  "display_name": "棉花小魔女 回旋镖 / Cotton Boomerang",
+  "game_driver": "cottonbm",
+  "rom_file": "cottonbm.zip",
+  "rom_sha256": "f7b0b25cb14ec7db810938fd30d14eb06d5f94e565340546734ad08556cc23e2",
+  "bios_file": [
+    "stvbios.zip",
+    "segabill.zip"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "display_name": "雷电 II DX硬件韩版 / Raiden II (DX hardware)",
+  "game_driver": "raiden2dx",
+  "rom_file": "raiden2dx.zip",
+  "rom_sha256": "7ecad0420480e3120d907c3182d0380148d10078b1720818d6f8304c024a8664",
+  "bios_file": [
+    "raiden2.zip"
+  ]
+}

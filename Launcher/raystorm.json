@@ -1,0 +1,9 @@
+{
+  "display_name": "镭射风暴 / RayStorm",
+  "game_driver": "raystorm",
+  "rom_file": "raystorm.zip",
+  "rom_sha256": "6535315447144e354347d0bc2bc0a756d9720de2eb378590b30c5c5b646e6209",
+  "bios_file": [
+    "coh1000t.zip"
+  ]
+}

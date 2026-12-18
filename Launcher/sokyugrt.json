@@ -1,0 +1,10 @@
+{
+  "display_name": "苍穹红莲队 / Soukyugurentai",
+  "game_driver": "sokyugrt",
+  "rom_file": "sokyugrt.zip",
+  "rom_sha256": "96e3369f56c433d7099f8367f3cc4caa3a162d9deb4c4f88f65fc420a74d2520",
+  "bios_file": [
+    "stvbios.zip",
+    "segabill.zip"
+  ]
+}

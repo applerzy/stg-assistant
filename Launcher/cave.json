@@ -1,0 +1,138 @@
+{
+  "ddonpach": {
+    "base": 1059980,
+    "stride": 64,
+    "stock": 36,
+    "inv": 62,
+    "x": 6,
+    "y": 8,
+    "button": 32,
+    "lives": 1055077
+  },
+  "esprade": {
+    "base": 1058570,
+    "stride": 80,
+    "stock": 70,
+    "inv": 62,
+    "x": 2,
+    "y": 4,
+    "button": 64,
+    "lives": 1058127
+  },
+  "donpachi": {
+    "base": 1057112,
+    "stride": 64,
+    "stock": 35,
+    "inv": 62,
+    "x": 6,
+    "y": 8,
+    "button": 32,
+    "lives": 1055279
+  },
+  "feversos": {
+    "base": 1071638,
+    "stride": 64,
+    "stock": 37,
+    "inv": 62,
+    "x": 6,
+    "y": 8,
+    "button": 32,
+    "lives": 1069765
+  },
+  "guwange": {
+    "base": 2107610,
+    "stride": 96,
+    "stock": 31,
+    "inv": 62,
+    "x": 2,
+    "y": 4,
+    "button": 64,
+    "input_port": ":IN0",
+    "input_shift": 8,
+    "lives": 2107098
+  },
+  "ddp3": {
+    "base": 8455588,
+    "stride": 98,
+    "stock": 36,
+    "inv": 62,
+    "x": 2,
+    "y": 4,
+    "button": 64,
+    "input_port": ":P1P2",
+    "input_shift": 8,
+    "lives": 8467057,
+    "defence_flag": 16384,
+    "alternate": 8500818
+  },
+  "ddpdojblkb": {
+    "base": 8455138,
+    "stride": 98,
+    "stock": 36,
+    "inv": 62,
+    "x": 2,
+    "y": 4,
+    "button": 64,
+    "input_port": ":P1P2",
+    "input_shift": 8,
+    "lives": 8466619,
+    "defence_flag": 16384,
+    "alternate": 8500820
+  },
+  "espgal": {
+    "base": 8449686,
+    "stride": 160,
+    "stock": 36,
+    "stock_size": 2,
+    "inv": 57,
+    "x": 2,
+    "y": 4,
+    "button": 128,
+    "input_port": ":P1P2",
+    "input_shift": 8,
+    "lives": 8468951
+  },
+  "ket": {
+    "base": 8453794,
+    "stride": 112,
+    "stock": 36,
+    "stock_size": 2,
+    "inv": 58,
+    "x": 2,
+    "y": 4,
+    "button": 64,
+    "input_port": ":P1P2",
+    "input_shift": 8,
+    "lives": 8463474
+  },
+  "progearu": {
+    "base": 16728802,
+    "stride": 96,
+    "stock": 35,
+    "inv": 62,
+    "x": 2,
+    "y": 4,
+    "button": 32,
+    "input_port": ":IN0",
+    "input_shift": 8,
+    "lives": 16727923,
+    "dot_rotation": 90
+  },
+  "ddp2": {
+    "kind": "beestorm",
+    "base": 8463674,
+    "stride": 402,
+    "stock": 8477094,
+    "inv": 198,
+    "x": 44,
+    "y": 46,
+    "lives": 8477300,
+    "native_hook": {
+      "address": 1381686,
+      "before": "2f0a246f0008",
+      "entry": "4ef9002fff00",
+      "body_address": 3145472,
+      "body": "48e7fffe206f00400c5000046600004e4a6800c266000046700030280002e74843f9008159a44a6800066600000e4a310002670000286000000c0c31004000026500001a2f08226800ec4e91205f4a6800c6670000084cdf7fff4e754cdf7fff2f0a246f00084ef90015153c"
+    }
+  }
+}

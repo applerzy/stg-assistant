@@ -1,0 +1,6 @@
+{
+  "display_name": "E.D.F.: Earth Defense Force (World)",
+  "game_driver": "edf",
+  "rom_file": "edf.zip",
+  "rom_sha256": "a03b1f02832e337d3807d89239b67231cf7f30f675e80a64262ccacfee74059e"
+}

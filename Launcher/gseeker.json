@@ -1,0 +1,6 @@
+{
+  "display_name": "栅幕巡航 / Grid Seeker",
+  "game_driver": "gseeker",
+  "rom_file": "gseeker.zip",
+  "rom_sha256": "5f5538b73ced24cbdb1d2b8b93ad0defc827ffaca4689d3cad67d013afd7e8e4"
+}

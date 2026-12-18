@@ -1,0 +1,10 @@
+{
+  "display_name": "Progear (USA 010117)",
+  "game_driver": "progearu",
+  "rom_file": "progearu.zip",
+  "rom_sha256": "7fd3d4d666f85e1a94cf375192c8bd8fec39ef88016a16058310065fad663ff0",
+  "input_alias": "progear.zip",
+  "driver_aliases": [
+    "progear"
+  ]
+}

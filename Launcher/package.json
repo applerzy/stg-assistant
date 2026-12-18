@@ -1,0 +1,7 @@
+{
+  "display_name": "aerofgt Auto_Bomb",
+  "rom_file": "aerofgtab.zip",
+  "rom_sha256": "4e80bd83a2aae3263df6c2124875325ccdac76b419c8f2bbfd9467a0e30bb410",
+  "game_driver": "aerofgt",
+  "launcher_version": "1.2"
+}

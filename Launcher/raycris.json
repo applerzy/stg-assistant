@@ -1,0 +1,11 @@
+{
+  "display_name": "镭射危机 / RayCrisis",
+  "game_driver": "raycris",
+  "rom_file": "raycris.zip",
+  "rom_sha256": "fa789b062b2bf065c2fa981f66820aef147bbf66702604e0c151597d4c551ebe",
+  "bios_file": [
+    "coh3002t.zip"
+  ],
+  "disk_file": "raycris/raycris.chd",
+  "disk_sha256": "0994de00ce386674dd98dcfb9034ef73ad99d8445a6eeceb940692d8402378f5"
+}

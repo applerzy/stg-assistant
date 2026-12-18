@@ -1,0 +1,9 @@
+{
+  "display_name": "四国战机 3 / Aero Fighters 3",
+  "game_driver": "sonicwi3",
+  "rom_file": "sonicwi3.zip",
+  "rom_sha256": "e9f1b920b2f856c418a37e23e54a08f154291ad693453e53471a8e10d3bb9a52",
+  "bios_file": [
+    "neogeo.zip"
+  ]
+}

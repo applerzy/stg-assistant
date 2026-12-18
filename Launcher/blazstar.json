@@ -1,0 +1,7 @@
+{
+  "display_name": "闪亮之星 / Blazing Star",
+  "game_driver": "blazstar",
+  "rom_file": "blazstar.zip",
+  "rom_sha256": "ce757efc7d20cdbfae277a10ac09c086ae0e906d8d276a7cabe725f4f6df1ab8",
+  "bios_file": "neogeo.zip"
+}

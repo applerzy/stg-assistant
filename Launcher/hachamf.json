@@ -1,0 +1,7 @@
+{
+  "display_name": "动物也疯狂 / Hacha Mecha Fighter",
+  "game_driver": "hachamf",
+  "rom_file": "hachamf.zip",
+  "rom_sha256": "8450bea4e351a17a1a34edf835a510b147bbbbabe753af16f33ea02654882282",
+  "bios_file": "nmk004.zip"
+}

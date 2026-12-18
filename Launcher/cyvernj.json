@@ -1,0 +1,10 @@
+{
+  "display_name": "龙之武器 / Cyvern: The Dragon Weapons",
+  "game_driver": "cyvernj",
+  "rom_file": "cyvernj.zip",
+  "rom_sha256": "4dd1f7f810a0d0a6487883f14e727fc1b22f7fec6e8330ee7039ec7428287432",
+  "bios_file": [
+    "cyvern.zip",
+    "skns.zip"
+  ]
+}

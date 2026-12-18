@@ -1,0 +1,11 @@
+{
+  "display_name": "雷鸟之翼 2 / Giga Wing 2",
+  "game_driver": "gwing2",
+  "rom_file": "gwing2.zip",
+  "rom_sha256": "0169690f60eeffbfb08d0d3161731462836bcae382088a0cf428251f78ad5209",
+  "bios_file": [
+    "naomi.zip",
+    "mie.zip",
+    "jvs13551.zip"
+  ]
+}

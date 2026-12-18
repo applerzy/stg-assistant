@@ -1,0 +1,6 @@
+{
+  "display_name": "tengai Auto Bomb",
+  "rom_file": "tengaiab.zip",
+  "rom_sha256": "65804545814c52579d2292dbb65959fdbd41593d2e256235b819654eaa084712",
+  "game_driver": "tengai"
+}
